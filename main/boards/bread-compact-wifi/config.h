@@ -51,6 +51,7 @@
 
 #define DISPLAY_MIRROR_X true
 #define DISPLAY_MIRROR_Y true
+#define AUDIO_AMP_ENABLE_GPIO GPIO_NUM_17
 
 
 // A MCP Test: Control a lamp
