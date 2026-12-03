@@ -161,6 +161,8 @@ public:
         InitializeDisplayI2c();
         InitializeSsd1306Display();
         InitializeButtons();
+        gpio_reset_pin(AUDIO_AMP_ENABLE_GPIO);gpio_set_direction(AUDIO_AMP_ENABLE_GPIO,GPIO_MODE_OUTPUT);gpio_set_level(AUDIO_AMP_TNABLE_GPIO, 1);
+        gpio_set_level(AUDIO_AMP_ENABLE_GPIO, 1);
         InitializeTools();
     }
 
